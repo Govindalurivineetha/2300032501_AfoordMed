@@ -1,0 +1,17 @@
+# Node modules
+/node_modules/
+/notification_app/node_modules/
+/LoggingMiddleware/node_modules/
+
+# Build output
+/notification_app/dist/
+/notification_app/.vite/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Editor directories and logs
+.vscode/
+.env
+*.log
